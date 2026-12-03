@@ -1,0 +1,111 @@
+fare_id,vehicle_type,vehicle_make,fare_per_km,fare_city
+FARE0001,Hatchback,Maruti Suzuki WagonR,22.68,MH01
+FARE0002,Hatchback,Hyundai Grand i10,27.67,MH01
+FARE0003,Sedan,Maruti Suzuki Dzire,33.74,MH01
+FARE0004,Sedan,Hyundai Aura,32.69,MH01
+FARE0005,Sedan,Honda Amaze,30.52,MH01
+FARE0006,Sedan,Tata Tigor,28.1,MH01
+FARE0007,Sedan,Toyota Etios,28.46,MH01
+FARE0008,MUV,Maruti Suzuki Ertiga,45.69,MH01
+FARE0009,MUV,Kia Carens,45.26,MH01
+FARE0010,MUV,Mahindra Marazzo,45.22,MH01
+FARE0011,SUV,Toyota Innova Crysta,50.7,MH01
+FARE0012,Hatchback,Maruti Suzuki WagonR,25.73,DL02
+FARE0013,Hatchback,Hyundai Grand i10,25.91,DL02
+FARE0014,Sedan,Maruti Suzuki Dzire,28.61,DL02
+FARE0015,Sedan,Hyundai Aura,28.37,DL02
+FARE0016,Sedan,Honda Amaze,29.66,DL02
+FARE0017,Sedan,Tata Tigor,28.22,DL02
+FARE0018,Sedan,Toyota Etios,30.97,DL02
+FARE0019,MUV,Maruti Suzuki Ertiga,39.84,DL02
+FARE0020,MUV,Kia Carens,40.63,DL02
+FARE0021,MUV,Mahindra Marazzo,42.67,DL02
+FARE0022,SUV,Toyota Innova Crysta,50.56,DL02
+FARE0023,Hatchback,Maruti Suzuki WagonR,21.73,KA03
+FARE0024,Hatchback,Hyundai Grand i10,23.32,KA03
+FARE0025,Sedan,Maruti Suzuki Dzire,31.01,KA03
+FARE0026,Sedan,Hyundai Aura,33.55,KA03
+FARE0027,Sedan,Honda Amaze,30.36,KA03
+FARE0028,Sedan,Tata Tigor,30.36,KA03
+FARE0029,Sedan,Toyota Etios,32.06,KA03
+FARE0030,MUV,Maruti Suzuki Ertiga,36.76,KA03
+FARE0031,MUV,Kia Carens,44.51,KA03
+FARE0032,MUV,Mahindra Marazzo,39.09,KA03
+FARE0033,SUV,Toyota Innova Crysta,50.43,KA03
+FARE0034,Hatchback,Maruti Suzuki WagonR,24.64,TN04
+FARE0035,Hatchback,Hyundai Grand i10,25.79,TN04
+FARE0036,Sedan,Maruti Suzuki Dzire,31.89,TN04
+FARE0037,Sedan,Hyundai Aura,28.22,TN04
+FARE0038,Sedan,Honda Amaze,27.85,TN04
+FARE0039,Sedan,Tata Tigor,29.94,TN04
+FARE0040,Sedan,Toyota Etios,29.2,TN04
+FARE0041,MUV,Maruti Suzuki Ertiga,35.46,TN04
+FARE0042,MUV,Kia Carens,41.03,TN04
+FARE0043,MUV,Mahindra Marazzo,35.68,TN04
+FARE0044,SUV,Toyota Innova Crysta,59.09,TN04
+FARE0045,Hatchback,Maruti Suzuki WagonR,20.14,TS05
+FARE0046,Hatchback,Hyundai Grand i10,23.66,TS05
+FARE0047,Sedan,Maruti Suzuki Dzire,28.0,TS05
+FARE0048,Sedan,Hyundai Aura,29.5,TS05
+FARE0049,Sedan,Honda Amaze,31.28,TS05
+FARE0050,Sedan,Tata Tigor,26.05,TS05
+FARE0051,Sedan,Toyota Etios,32.74,TS05
+FARE0052,MUV,Maruti Suzuki Ertiga,41.18,TS05
+FARE0053,MUV,Kia Carens,44.76,TS05
+FARE0054,MUV,Mahindra Marazzo,43.32,TS05
+FARE0055,SUV,Toyota Innova Crysta,54.36,TS05
+FARE0056,Hatchback,Maruti Suzuki WagonR,23.06,WB06
+FARE0057,Hatchback,Hyundai Grand i10,19.14,WB06
+FARE0058,Sedan,Maruti Suzuki Dzire,25.84,WB06
+FARE0059,Sedan,Hyundai Aura,24.81,WB06
+FARE0060,Sedan,Honda Amaze,28.03,WB06
+FARE0061,Sedan,Tata Tigor,26.19,WB06
+FARE0062,Sedan,Toyota Etios,26.36,WB06
+FARE0063,MUV,Maruti Suzuki Ertiga,39.65,WB06
+FARE0064,MUV,Kia Carens,37.45,WB06
+FARE0065,MUV,Mahindra Marazzo,35.8,WB06
+FARE0066,SUV,Toyota Innova Crysta,51.01,WB06
+FARE0067,Hatchback,Maruti Suzuki WagonR,19.22,MH07
+FARE0068,Hatchback,Hyundai Grand i10,24.29,MH07
+FARE0069,Sedan,Maruti Suzuki Dzire,26.03,MH07
+FARE0070,Sedan,Hyundai Aura,32.55,MH07
+FARE0071,Sedan,Honda Amaze,32.82,MH07
+FARE0072,Sedan,Tata Tigor,25.9,MH07
+FARE0073,Sedan,Toyota Etios,25.54,MH07
+FARE0074,MUV,Maruti Suzuki Ertiga,41.15,MH07
+FARE0075,MUV,Kia Carens,42.19,MH07
+FARE0076,MUV,Mahindra Marazzo,41.37,MH07
+FARE0077,SUV,Toyota Innova Crysta,56.13,MH07
+FARE0078,Hatchback,Maruti Suzuki WagonR,17.71,GJ08
+FARE0079,Hatchback,Hyundai Grand i10,20.3,GJ08
+FARE0080,Sedan,Maruti Suzuki Dzire,24.78,GJ08
+FARE0081,Sedan,Hyundai Aura,29.8,GJ08
+FARE0082,Sedan,Honda Amaze,29.75,GJ08
+FARE0083,Sedan,Tata Tigor,25.26,GJ08
+FARE0084,Sedan,Toyota Etios,24.43,GJ08
+FARE0085,MUV,Maruti Suzuki Ertiga,34.37,GJ08
+FARE0086,MUV,Kia Carens,36.41,GJ08
+FARE0087,MUV,Mahindra Marazzo,38.94,GJ08
+FARE0088,SUV,Toyota Innova Crysta,51.16,GJ08
+FARE0089,Hatchback,Maruti Suzuki WagonR,22.16,RJ09
+FARE0090,Hatchback,Hyundai Grand i10,20.74,RJ09
+FARE0091,Sedan,Maruti Suzuki Dzire,24.55,RJ09
+FARE0092,Sedan,Hyundai Aura,28.49,RJ09
+FARE0093,Sedan,Honda Amaze,30.48,RJ09
+FARE0094,Sedan,Tata Tigor,26.53,RJ09
+FARE0095,Sedan,Toyota Etios,28.88,RJ09
+FARE0096,MUV,Maruti Suzuki Ertiga,35.57,RJ09
+FARE0097,MUV,Kia Carens,37.72,RJ09
+FARE0098,MUV,Mahindra Marazzo,35.96,RJ09
+FARE0099,SUV,Toyota Innova Crysta,43.06,RJ09
+FARE0100,Hatchback,Maruti Suzuki WagonR,18.09,KL10
+FARE0101,Hatchback,Hyundai Grand i10,18.61,KL10
+FARE0102,Sedan,Maruti Suzuki Dzire,28.57,KL10
+FARE0103,Sedan,Hyundai Aura,26.38,KL10
+FARE0104,Sedan,Honda Amaze,29.17,KL10
+FARE0105,Sedan,Tata Tigor,29.44,KL10
+FARE0106,Sedan,Toyota Etios,25.94,KL10
+FARE0107,MUV,Maruti Suzuki Ertiga,35.59,KL10
+FARE0108,MUV,Kia Carens,40.55,KL10
+FARE0109,MUV,Mahindra Marazzo,34.98,KL10
+FARE0110,SUV,Toyota Innova Crysta,44.62,KL10

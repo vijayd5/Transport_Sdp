@@ -1,0 +1,45 @@
+object_type,layer,name,identifier,notes
+CATALOG,,transportation,transportation,Shared catalog (also used by Meta_AutoLoader project)
+SCHEMA,bronze,bronze,transportation.bronze,Shared raw layer
+SCHEMA,silver,silver,transportation.silver,Shared silver layer
+SCHEMA,gold,gold,transportation.gold,Shared gold layer
+VOLUME,bronze,raw_files,transportation.bronze.raw_files,Source volume - SHARED with Meta_AutoLoader (trips/ subfolder used by both)
+VOLUME,bronze,raw_files/dim,transportation.bronze.raw_files/dim,Empty folder
+STREAMING_TABLE,bronze,trips_bronze,transportation.bronze.trips_bronze,Auto Loader ST on raw_files/trips/ (SHARED source folder)
+MATERIALIZED_VIEW,bronze,city,transportation.bronze.city,From seed_data/transportation_cities.csv
+MATERIALIZED_VIEW,bronze,drivers,transportation.bronze.drivers,From seed_data/drivers_unique.csv
+MATERIALIZED_VIEW,bronze,fares,transportation.bronze.fares,From seed_data/fares_master.csv
+MATERIALIZED_VIEW,bronze,vehicles,transportation.bronze.vehicles,From seed_data/vehicles_3rdparty.csv
+SDP_BACKING,bronze,materialization tables + event_log,transportation.bronze.__materialization_mat_54ebe209_*,5 backing tables (city drivers fares trips_bronze vehicles) + event_log
+STREAMING_TABLE,silver,trips_silver,transportation.silver.trips_silver,Cleaned validated trips with CDC upsert
+MATERIALIZED_VIEW,silver,city,transportation.silver.city,Silver city
+MATERIALIZED_VIEW,silver,dim_calendar,transportation.silver.dim_calendar,Calendar dimension (201 rows) from calendar.py config
+MATERIALIZED_VIEW,silver,drivers,transportation.silver.drivers,Silver drivers
+MATERIALIZED_VIEW,silver,fares,transportation.silver.fares,Silver fares
+MATERIALIZED_VIEW,silver,vehicles,transportation.silver.vehicles,Silver vehicles
+SDP_BACKING,silver,materialization tables,transportation.silver.__materialization_mat_54ebe209_*,6 backing tables (city dim_calendar drivers fares trips_silver vehicles)
+VIEW,gold,trips_gold_master_vw,transportation.gold.trips_gold_master_vw,Gold master view
+VIEW,gold,city trips views (10),transportation.gold.trips_*_vw,Ahmedabad Bengaluru Chennai Delhi Hyderabad Jaipur Kochi Kolkata Mumbai Pune
+PIPELINE_FILE,bronze,city.py,transformations/bronze/city.py,Bronze MV city
+PIPELINE_FILE,bronze,drivers.py,transformations/bronze/drivers.py,Bronze MV drivers
+PIPELINE_FILE,bronze,fares.py,transformations/bronze/fares.py,Bronze MV fares
+PIPELINE_FILE,bronze,vehicles.py,transformations/bronze/vehicles.py,Bronze MV vehicles
+PIPELINE_FILE,bronze,trips_brz.py,transformations/bronze/trips_brz.py,Bronze ST trips_bronze (Auto Loader + column rename + metadata)
+PIPELINE_FILE,bronze,calendar.py,transformations/bronze/calendar.py,Silver dim_calendar generator (start_date/end_date config)
+PIPELINE_FILE,silver,city_slv.py,transformations/silver/city_slv.py,Silver MV city
+PIPELINE_FILE,silver,drivers_slv.py,transformations/silver/drivers_slv.py,Silver MV drivers
+PIPELINE_FILE,silver,fares_slv.py,transformations/silver/fares_slv.py,Silver MV fares
+PIPELINE_FILE,silver,vehicles_slv.py,transformations/silver/vehicles_slv.py,Silver MV vehicles
+PIPELINE_FILE,silver,trips_slv.py,transformations/silver/trips_slv.py,Silver ST trips_silver + staging view
+PIPELINE_FILE,gold,trips_gold.sql,transformations/gold/trips_gold.sql,Gold master view
+PIPELINE_FILE,gold,trip_gold_city_views.sql,transformations/gold/trip_gold_city_views.sql,10 city gold views
+NOTEBOOK,gold,NB02_city_trips_gold_views,transformations/gold/NB02_city_trips_gold_views.py,Gold city views notebook
+SQL,,grants_city_managers.sql,sql/grants_city_managers.sql,Grants to city managers
+SCRIPT,maintenance,cleanup_orphan_tables.py,maintenance/cleanup_orphan_tables.py,Orphan table cleanup
+PIPELINE_EXPORT,,transportation-bronze.json,pipelines/transportation-bronze.json,Pipeline settings export (54ebe209)
+SEED_CSV,,transportation_cities.csv,seed_data/transportation_cities.csv,City dim source
+SEED_CSV,,drivers_unique.csv,seed_data/drivers_unique.csv,Drivers source
+SEED_CSV,,fares_master.csv,seed_data/fares_master.csv,Fares source
+SEED_CSV,,vehicles_3rdparty.csv,seed_data/vehicles_3rdparty.csv,Vehicles source
+SEED_NOTE,,trips files,raw_files/trips/,196 shared trips files NOT duplicated here - see meta_autoloader_dqx repo
+JOB,,none,n/a,No job - pipeline triggered manually

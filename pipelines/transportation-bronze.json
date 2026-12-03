@@ -1,0 +1,14 @@
+{
+  "name": "transportation-bronze",
+  "pipeline_id_source": "54ebe209-5678-464f-a3cf-70a327050244",
+  "note": "Re-create via Pipelines > Create pipeline > Import/edit. Update library glob path to your cloned transportation-bronze/transformations folder.",
+  "catalog": "transportation",
+  "schema": "bronze",
+  "serverless": true,
+  "photon": true,
+  "continuous": false,
+  "development": false,
+  "channel": "CURRENT",
+  "configuration": {"start_date": "01-05-2026", "end_date": "17-11-2026"},
+  "libraries": [{"glob": {"include": "/Workspace/Users/vijaykumar.oracle@gmail.com/transportation-bronze/transformations/**"}}]
+}
